@@ -81,12 +81,12 @@ Africa_Internet_Usage_Dashboard.xlsx
 ---
 
 ## 📢 About the Author
-**Eugene — BSIT Student | Aspiring Data Analyst (Kenya)**  
+**Frank — BSIT Student | Aspiring Data Analyst (Kenya)**  
 I’m passionate about using data to tell meaningful stories that inspire development and digital growth across Africa.  
 
 Let’s connect:  
-📧 [Your Email Here]  
-🔗 [LinkedIn Profile Here]
+📧 makorifrank96@gmail.com  
+🔗 https://www.linkedin.com/in/frankline-makori-546b88247/?trk=opento_sprofile_details
 
 ---
 
