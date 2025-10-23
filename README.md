@@ -1,7 +1,7 @@
 # 🌍 Internet Usage Growth in Africa (2010–2023)
 
 ### 📊 Excel Data Analysis & Dashboard Project  
-**Project by Eugene — BSIT Student | Data Analyst Learner**
+**Project by Frank — BSIT Student | Data Analyst Learner**
 
 ---
 
@@ -50,7 +50,7 @@ The Excel Dashboard includes:
 - Consistent **blue color palette** for clarity and readability  
 - Clean, professional layout with **labels and data callouts**  
 - Attribution in header:  
-  *“Project by Eugene — BSIT Student | Data Analyst Learner”*
+  *“Project by Frank — BSIT Student | Data Analyst Learner”*
 
 ---
 
